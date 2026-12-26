@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23L77,31V52C77,67.5 67.1,80.4 54,85C40.9,80.4 31,67.5 31,52V31L54,23Z"
+        android:strokeWidth="4.5"
+        android:strokeColor="#00B894"
+        android:strokeLineJoin="round" />
+    <!-- Wi-Fi wave arcs inside shield -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,43C49.1,38.2 58.9,38.2 65,43"
+        android:strokeWidth="3.5"
+        android:strokeColor="#64FFDA"
+        android:strokeLineCap="round" />
+    <!-- Stylized H emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,49h5.5v10h11V49H65v24h-5.5V64h-11v9H43V49z" />
+    <!-- Signal node dot -->
+    <path
+        android:fillColor="#00B894"
+        android:pathData="M54,35m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

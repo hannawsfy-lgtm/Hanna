@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Hanna</string>
+    <string name="app_tagline">Your Home Wi-Fi Guardian</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Devices</string>
+    <string name="nav_router">My Router</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Meet Hanna</string>
+    <string name="onboarding_subtitle">See every device on your home Wi-Fi, stop intruders, and manage speeds — no router login needed.</string>
+    <string name="perm_local_net_title">Local Network Discovery</string>
+    <string name="perm_local_net_desc">Scans your Wi-Fi using Ping Sweep, ARP, mDNS, and NetBIOS to list IP, MAC, and vendor.</string>
+    <string name="perm_location_title">Location / Nearby Wi-Fi</string>
+    <string name="perm_location_desc">Required by Android to read your Wi-Fi network name (SSID) and signal strength.</string>
+    <string name="perm_notif_title">Unknown Device Alerts</string>
+    <string name="perm_notif_desc">Sends an instant notification whenever a new unknown device joins your network.</string>
+    <string name="perm_root_title">Transparency on Root Access</string>
+    <string name="perm_root_desc">Discovery, alerts, and monitoring work without root. Full ARP spoofing block and live bandwidth shaping require root access on Android.</string>
+    <string name="btn_grant_start">Allow &amp; Start Scanning</string>
+    <string name="btn_skip_continue">Continue without extra permissions</string>
+
+    <!-- Home Screen -->
+    <string name="status_scanning">Scanning local network…</string>
+    <string name="btn_scan_now">Scan</string>
+    <string name="label_online">Online</string>
+    <string name="label_offline">Offline</string>
+    <string name="label_blocked">Blocked</string>
+    <string name="label_throttled">Limited</string>
+    <string name="label_guest">Guest</string>
+    <string name="label_router">Router</string>
+    <string name="label_this_device">This Phone</string>
+    <string name="label_unknown">New</string>
+    <string name="label_connected_limit">%1$d / %2$d devices</string>
+    <string name="filter_all">All</string>
+    <string name="filter_online">Online</string>
+    <string name="filter_blocked">Blocked</string>
+    <string name="filter_guests">Guests</string>
+    <string name="filter_unknown">Unknown</string>
+    <string name="guest_mode_banner">Guest Mode Active</string>
+    <string name="guest_mode_desc">Restricted window: %1$02d:00 – %2$02d:00</string>
+    <string name="btn_block">Block</string>
+    <string name="btn_unblock">Unblock</string>
+    <string name="empty_devices">No devices found yet. Tap Scan while connected to Wi-Fi.</string>
+    <string name="search_devices_hint">Search by name, IP, or vendor…</string>
+
+    <!-- Root Transparency -->
+    <string name="root_active_title">Root Control Active</string>
+    <string name="root_active_desc">Full ARP spoofing block &amp; live bandwidth throttling are enabled.</string>
+    <string name="root_missing_title">No Root Detected (Monitor Mode)</string>
+    <string name="root_missing_desc">Discovery, alerts &amp; logs work normally. Block/throttle policies are saved locally because Android requires root for ARP packet control.</string>
+
+    <!-- Device Detail Screen -->
+    <string name="detail_title">Device Details</string>
+    <string name="detail_edit_name">Custom Name</string>
+    <string name="detail_save_name">Save</string>
+    <string name="detail_device_type">Device Type</string>
+    <string name="detail_network_info">Network Info</string>
+    <string name="detail_ip">IP Address</string>
+    <string name="detail_mac">MAC Address</string>
+    <string name="detail_vendor">Manufacturer</string>
+    <string name="detail_source">Discovered via</string>
+    <string name="detail_trusted">Trusted Device</string>
+    <string name="detail_block_title">Internet Access Control</string>
+    <string name="detail_block_desc">Disconnect this device using local ARP control between the device and router.</string>
+    <string name="detail_throttle_title">Bandwidth Throttling</string>
+    <string name="detail_throttle_unlimited">Unlimited</string>
+    <string name="detail_throttle_limit">%1$s</string>
+    <string name="detail_throttle_note">Throttling shapes packet flow or applies scheduled access limits. Live shaping requires root.</string>
+    <string name="detail_guest_title">Guest Mode Policy</string>
+    <string name="detail_guest_desc">Mark as Guest to automatically restrict access during the configured quiet window.</string>
+    <string name="detail_guest_window">Blocked from %1$02d:00 to %2$02d:00</string>
+    <string name="detail_usage_title">Approximate Data Usage</string>
+    <string name="detail_download">Download</string>
+    <string name="detail_upload">Upload</string>
+    <string name="detail_history_title">Connection History</string>
+    <string name="detail_no_history">No events recorded yet.</string>
+
+    <!-- Router Screen -->
+    <string name="router_title">My Router</string>
+    <string name="router_signal">Signal Strength</string>
+    <string name="router_band">Frequency Band</string>
+    <string name="router_speed">Link Speed</string>
+    <string name="router_gateway">Gateway IP</string>
+    <string name="router_local_ip">Phone IP</string>
+    <string name="router_subnet">Subnet Mask</string>
+    <string name="router_dns">Primary DNS</string>
+    <string name="router_bssid">Router BSSID</string>
+    <string name="router_connected">Connected Devices</string>
+    <string name="router_upnp_title">UPnP / TR-064 Router Integration</string>
+    <string name="router_upnp_disclaimer">Optional advanced probe. Many home routers disable UPnP or TR-064 for security, so this may not be available on every router.</string>
+    <string name="router_upnp_supported">Supported &amp; Connected</string>
+    <string name="router_upnp_not_supported">Not available on this router</string>
+    <string name="router_upnp_probe">Check Router Protocols</string>
+    <string name="router_wan_status">WAN Status</string>
+    <string name="router_model">Model</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_limit_section">Network Limits</string>
+    <string name="settings_max_devices">Max Simultaneous Devices</string>
+    <string name="settings_auto_block">Auto-block when over limit</string>
+    <string name="settings_auto_block_desc">Requires Root for live ARP blocking.</string>
+    <string name="settings_alerts_section">Monitoring &amp; Alerts</string>
+    <string name="settings_unknown_alerts">Unknown Device Alerts</string>
+    <string name="settings_unknown_alerts_desc">Notify immediately when a new device joins.</string>
+    <string name="settings_scan_interval">Background Scan Interval</string>
+    <string name="settings_scan_every_min">Every %1$d min</string>
+    <string name="settings_guest_section">Guest Mode Schedule</string>
+    <string name="settings_guest_enable">Enable Guest Mode Isolation</string>
+    <string name="settings_guest_start">Restriction Start Hour</string>
+    <string name="settings_guest_end">Restriction End Hour</string>
+    <string name="settings_language_section">Language</string>
+    <string name="settings_lang_ar">العربية (Arabic)</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_root_section">Root &amp; Diagnostics</string>
+    <string name="settings_recheck_root">Re-check Root Access</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alerts">Hanna Security Alerts</string>
+    <string name="notif_channel_alerts_desc">Instant alerts when unknown devices join your Wi-Fi or limits are exceeded.</string>
+    <string name="notif_unknown_device_title">New Device Joined Wi-Fi</string>
+    <string name="notif_unknown_device_body">%1$s (%2$s) • %3$s</string>
+    <string name="notif_limit_title">Device Limit Exceeded</string>
+    <string name="notif_limit_body">%1$d devices connected (limit is %2$d).</string>
+
+    <!-- Device Types -->
+    <string name="type_smartphone">Smartphone</string>
+    <string name="type_laptop">Laptop / PC</string>
+    <string name="type_smart_tv">Smart TV</string>
+    <string name="type_camera">Camera</string>
+    <string name="type_router">Router</string>
+    <string name="type_tablet">Tablet</string>
+    <string name="type_gaming">Gaming Console</string>
+    <string name="type_printer">Printer</string>
+    <string name="type_iot">Smart Home / IoT</string>
+    <string name="type_unknown">Unknown Device</string>
+</resources>

@@ -1,0 +1,139 @@
+<resources>
+    <string name="app_name">Hanna</string>
+    <string name="app_tagline">حارس شبكة الواي فاي المنزلية</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الأجهزة</string>
+    <string name="nav_router">راوتري</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">أهلاً بك في Hanna</string>
+    <string name="onboarding_subtitle">شوف كل الأجهزة المتصلة بشبكتك، احظر المتطفلين، وتحكم في السرعات بسهولة — بدون دخول صفحة الراوتر.</string>
+    <string name="perm_local_net_title">اكتشاف الشبكة المحلية</string>
+    <string name="perm_local_net_desc">يمسح الشبكة عبر Ping Sweep وARP وmDNS وNetBIOS لعرض الـ IP والـ MAC والشركة المصنعة.</string>
+    <string name="perm_location_title">الموقع / أجهزة الواي فاي القريبة</string>
+    <string name="perm_location_desc">مطلوب من نظام أندرويد لقراءة اسم الشبكة (SSID) وقوة الإشارة.</string>
+    <string name="perm_notif_title">تنبيهات الأجهزة الجديدة</string>
+    <string name="perm_notif_desc">إشعار فوري أول ما أي جهاز غير معروف يدخل على شبكتك.</string>
+    <string name="perm_root_title">شفافية صلاحية الروت (Root)</string>
+    <string name="perm_root_desc">المسح والتنبيهات والمراقبة تشتغل بدون روت. أما الحظر الكامل عبر ARP Spoofing وتقييد السرعة الفعلي فيحتاجان صلاحية Root على الأندرويد.</string>
+    <string name="btn_grant_start">سماح وبدء الفحص</string>
+    <string name="btn_skip_continue">متابعة بدون صلاحيات إضافية</string>
+
+    <!-- Home Screen -->
+    <string name="status_scanning">جاري مسح الشبكة المحلية…</string>
+    <string name="btn_scan_now">فحص الآن</string>
+    <string name="label_online">متصل</string>
+    <string name="label_offline">غير متصل</string>
+    <string name="label_blocked">محظور</string>
+    <string name="label_throttled">مقيّد</string>
+    <string name="label_guest">ضيف</string>
+    <string name="label_router">راوتر</string>
+    <string name="label_this_device">هاتفك</string>
+    <string name="label_unknown">جديد</string>
+    <string name="label_connected_limit">%1$d / %2$d جهاز</string>
+    <string name="filter_all">الكل</string>
+    <string name="filter_online">متصل</string>
+    <string name="filter_blocked">محظور</string>
+    <string name="filter_guests">الضيوف</string>
+    <string name="filter_unknown">غير معروف</string>
+    <string name="guest_mode_banner">وضع عزل الضيوف مفعّل</string>
+    <string name="guest_mode_desc">فترة التقييد: %1$02d:00 – %2$02d:00</string>
+    <string name="btn_block">حظر</string>
+    <string name="btn_unblock">فك الحظر</string>
+    <string name="empty_devices">لا توجد أجهزة مكتشفة بعد. اضغط «فحص الآن» وأنت متصل بالواي فاي.</string>
+    <string name="search_devices_hint">ابحث بالاسم أو الـ IP أو الشركة…</string>
+
+    <!-- Root Transparency -->
+    <string name="root_active_title">صلاحية الروت مفعّلة</string>
+    <string name="root_active_desc">الحظر الكامل عبر ARP Spoofing وتقييد السرعة الفعلي متاحان الآن.</string>
+    <string name="root_missing_title">لا يوجد روت (وضع المراقبة)</string>
+    <string name="root_missing_desc">الفحص والتنبيهات وسجل الأجهزة تعمل بشكل طبيعي. سياسات الحظر/السرعة تُحفظ محلياً لأن أندرويد يتطلب روت للتحكم بحزم ARP.</string>
+
+    <!-- Device Detail Screen -->
+    <string name="detail_title">تفاصيل الجهاز</string>
+    <string name="detail_edit_name">تخصيص الاسم</string>
+    <string name="detail_save_name">حفظ</string>
+    <string name="detail_device_type">نوع الجهاز</string>
+    <string name="detail_network_info">معلومات الشبكة</string>
+    <string name="detail_ip">عنوان IP</string>
+    <string name="detail_mac">عنوان MAC</string>
+    <string name="detail_vendor">الشركة المصنعة</string>
+    <string name="detail_source">طريقة الاكتشاف</string>
+    <string name="detail_trusted">جهاز موثوق</string>
+    <string name="detail_block_title">التحكم في الإنترنت</string>
+    <string name="detail_block_desc">قطع الإنترنت عن هذا الجهاز عبر التحكم المحلي بجدول ARP بينه وبين الراوتر.</string>
+    <string name="detail_throttle_title">تقييد السرعة (Bandwidth)</string>
+    <string name="detail_throttle_unlimited">بلا حدود</string>
+    <string name="detail_throttle_limit">%1$s</string>
+    <string name="detail_throttle_note">تقييد السرعة يتم عبر التحكم في حجم الحزم أو جدولة الوصول. التطبيق الفعلي يتطلب Root.</string>
+    <string name="detail_guest_title">سياسة وضع الضيوف</string>
+    <string name="detail_guest_desc">تصنيف الجهاز كضيف لتقييد وصوله تلقائياً في الأوقات المحددة.</string>
+    <string name="detail_guest_window">مقيّد من %1$02d:00 إلى %2$02d:00</string>
+    <string name="detail_usage_title">استهلاك البيانات (تقريبي)</string>
+    <string name="detail_download">التحميل</string>
+    <string name="detail_upload">الرفع</string>
+    <string name="detail_history_title">سجل الاتصال</string>
+    <string name="detail_no_history">لا توجد أحداث مسجلة بعد.</string>
+
+    <!-- Router Screen -->
+    <string name="router_title">راوتري</string>
+    <string name="router_signal">قوة الإشارة</string>
+    <string name="router_band">نطاق التردد</string>
+    <string name="router_speed">سرعة الربط</string>
+    <string name="router_gateway">عنوان الراوتر (Gateway)</string>
+    <string name="router_local_ip">عنوان هاتفك (IP)</string>
+    <string name="router_subnet">قناع الشبكة (Subnet)</string>
+    <string name="router_dns">خادم DNS الأساسي</string>
+    <string name="router_bssid">معرّف الراوتر (BSSID)</string>
+    <string name="router_connected">الأجهزة المتصلة</string>
+    <string name="router_upnp_title">بروتوكولات الراوتر (UPnP / TR-064)</string>
+    <string name="router_upnp_disclaimer">ميزة اختيارية متقدمة للحصول على بيانات أدق من الراوتر مباشرة. كثير من الراوترات تُغلق هذه البروتوكولات لأسباب أمنية، لذا قد لا تكون متاحة لكل الراوترات.</string>
+    <string name="router_upnp_supported">مدعوم ومتصل</string>
+    <string name="router_upnp_not_supported">غير متاح على هذا الراوتر</string>
+    <string name="router_upnp_probe">فحص بروتوكولات الراوتر</string>
+    <string name="router_wan_status">حالة الإنترنت (WAN)</string>
+    <string name="router_model">الموديل</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_limit_section">حدود الشبكة</string>
+    <string name="settings_max_devices">الحد الأقصى للأجهزة المتصلة</string>
+    <string name="settings_auto_block">حظر تلقائي عند تجاوز الحد</string>
+    <string name="settings_auto_block_desc">يتطلب Root للحظر الفعلي عبر ARP.</string>
+    <string name="settings_alerts_section">المراقبة والتنبيهات</string>
+    <string name="settings_unknown_alerts">تنبيه عند دخول جهاز جديد</string>
+    <string name="settings_unknown_alerts_desc">إشعار فوري عند اتصال أي جهاز غير معروف.</string>
+    <string name="settings_scan_interval">معدل الفحص في الخلفية</string>
+    <string name="settings_scan_every_min">كل %1$d دقيقة</string>
+    <string name="settings_guest_section">جدولة وضع الضيوف</string>
+    <string name="settings_guest_enable">تفعيل عزل الضيوف</string>
+    <string name="settings_guest_start">بداية فترة التقييد (الساعة)</string>
+    <string name="settings_guest_end">نهاية فترة التقييد (الساعة)</string>
+    <string name="settings_language_section">اللغة</string>
+    <string name="settings_lang_ar">العربية</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_root_section">الروت والتشخيص</string>
+    <string name="settings_recheck_root">إعادة فحص صلاحية الروت</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_alerts">تنبيهات أمان Hanna</string>
+    <string name="notif_channel_alerts_desc">إشعارات فورية عند اتصال جهاز جديد أو تجاوز الحد الأقصى.</string>
+    <string name="notif_unknown_device_title">جهاز جديد دخل الشبكة!</string>
+    <string name="notif_unknown_device_body">%1$s (%2$s) • %3$s</string>
+    <string name="notif_limit_title">تم تجاوز حد الأجهزة المسموح</string>
+    <string name="notif_limit_body">المتصل الآن %1$d جهاز (الحد المسموح %2$d).</string>
+
+    <!-- Device Types -->
+    <string name="type_smartphone">هاتف ذكي</string>
+    <string name="type_laptop">لابتوب / كمبيوتر</string>
+    <string name="type_smart_tv">شاشة ذكية</string>
+    <string name="type_camera">كاميرا مراقبة</string>
+    <string name="type_router">راوتر</string>
+    <string name="type_tablet">تابلت</string>
+    <string name="type_gaming">جهاز ألعاب</string>
+    <string name="type_printer">طابعة</string>
+    <string name="type_iot">جهاز ذكي (IoT)</string>
+    <string name="type_unknown">جهاز غير معروف</string>
+</resources>
