@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -44,10 +44,26 @@ jobs:
       - name: Build Debug APK
         run: gradle assembleDebug --stacktrace
 
-      - name: Upload Hanna Debug APK
+      - name: Prepare named APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk Hanna-v1.0.0.apk
+
+      - name: Upload Hanna Debug APK (Artifact)
         uses: actions/upload-artifact@v4
         with:
           name: Hanna-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: Hanna-v1.0.0.apk
           retention-days: 30
           if-no-files-found: error
+
+      - name: Publish Direct APK Download to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if gh release view v1.0.0 >/dev/null 2>&1; then
+            gh release upload v1.0.0 Hanna-v1.0.0.apk --clobber
+          else
+            gh release create v1.0.0 Hanna-v1.0.0.apk \
+              --title "Hanna v1.0.0 (Android APK)" \
+              --notes "اضغط على Hanna-v1.0.0.apk بالأسفل للتحميل المباشر والتثبيت على هاتف أندرويد."
+          fi
+
